@@ -102,13 +102,13 @@
   <text x="864" y="136" text-anchor="end" font-size="12" fill="#ffffff">ID: anshkataria</text>
 
   <text class="label" x="436" y="168">ROLE</text>
-  <text class="value" x="500" y="168">SWE (Honours) @ UQ &#183; AI &amp; Data Intern @ ARM Hub</text>
+  <text class="value" x="500" y="168">SWE (Hons) @ UQ &#183; AI/Data Intern @ ARM Hub</text>
   <line class="dash" x1="436" y1="182" x2="864" y2="182"/>
 
   <text class="label" x="436" y="206">TYPES</text>
   <g>
     <rect x="436" y="222" width="130" height="26" rx="13" fill="#EE8130" stroke="#1a1a1a" stroke-width="2"/>
-    <text x="501" y="239" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">SpringBoot</text>
+    <text x="501" y="239" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">Spring Boot</text>
   </g>
   <g>
     <rect x="576" y="222" width="130" height="26" rx="13" fill="#6390F0" stroke="#1a1a1a" stroke-width="2"/>
@@ -124,15 +124,15 @@
   </g>
   <g>
     <rect x="576" y="256" width="130" height="26" rx="13" fill="#F7D02C" stroke="#1a1a1a" stroke-width="2"/>
-    <text x="641" y="273" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">DevOps</text>
+    <text x="641" y="273" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">Docker</text>
   </g>
   <g>
     <rect x="716" y="256" width="130" height="26" rx="13" fill="#A33EA1" stroke="#1a1a1a" stroke-width="2"/>
-    <text x="781" y="273" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">GenAI/ML</text>
+    <text x="781" y="273" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">LLM/RAG</text>
   </g>
   <g>
     <rect x="436" y="290" width="130" height="26" rx="13" fill="#96D9D6" stroke="#1a1a1a" stroke-width="2"/>
-    <text x="501" y="307" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">DB</text>
+    <text x="501" y="307" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a" font-family="Consolas, monospace">SQL</text>
   </g>
   <line class="dash" x1="436" y1="334" x2="864" y2="334"/>
 
@@ -142,13 +142,13 @@
   <text x="436" y="394" font-size="12" font-family="Consolas, monospace" fill="#1a1a1a" font-weight="bold">RESEARCH</text>
   <text x="524" y="394" font-size="11" font-family="Consolas, monospace" fill="#1a1a1a">Crypto crime attribution (UQ Honours)</text>
   <text x="436" y="416" font-size="12" font-family="Consolas, monospace" fill="#1a1a1a" font-weight="bold">AWARD</text>
-  <text x="524" y="416" font-size="11" font-family="Consolas, monospace" fill="#1a1a1a">Judges' Choice &#183; HackAIthon</text>
+  <text x="524" y="416" font-size="11" font-family="Consolas, monospace" fill="#1a1a1a">Judges' Choice &#183; UQ HackAIthon 2026</text>
   <line class="dash" x1="436" y1="434" x2="864" y2="434"/>
 
   <text class="label" x="436" y="456">ENTRY</text>
-  <text class="value" x="436" y="474" font-size="11">Builds backend systems and applied AI. Five-service F1</text>
-  <text class="value" x="436" y="487" font-size="11">analytics platform, serverless AWS event platform, and</text>
-  <text class="value" x="436" y="500" font-size="11">honours research attributing cryptocurrency crime.</text>
+  <text class="value" x="436" y="474" font-size="11">Builds backend platforms and applied AI systems:</text>
+  <text class="value" x="436" y="487" font-size="11">F1 analytics, full-stack commerce, and AWS serverless</text>
+  <text class="value" x="436" y="500" font-size="11">events; builds local text-to-SQL workflows at ARM Hub.</text>
   <line class="dash" x1="436" y1="514" x2="864" y2="514"/>
 
   <text class="label" x="436" y="536" font-size="11">EMAIL</text>
