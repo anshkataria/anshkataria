@@ -1,42 +1,48 @@
-# Ansh Kataria
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light.svg">
+  <img src="light.svg" alt="Pokédex-style trainer profile for Ansh Kataria">
+</picture>
 
-**Software Engineering (Honours) student at UQ · AI & Data Engineering Intern at ARM Hub**
+<p align="center">
+  <a href="https://anshkataria.me">Portfolio</a> ·
+  <a href="https://linkedin.com/in/anshkataria7">LinkedIn</a> ·
+  <a href="mailto:anshkataria710@gmail.com">Email</a> ·
+  <a href="https://github.com/anshkataria">GitHub</a>
+</p>
 
-[Portfolio](https://anshkataria.me) · [LinkedIn](https://linkedin.com/in/anshkataria7) · [Email](mailto:anshkataria710@gmail.com) · [GitHub](https://github.com/anshkataria)
+## Trainer profile
 
-I build backend platforms and applied AI systems, with a focus on reliable services and practical data workflows. Based in Brisbane, Australia.
+Software Engineering (Honours) student at The University of Queensland, expected to graduate in July 2027. I build backend platforms and applied AI systems, and I'm based in Brisbane, Australia.
 
-## About
+- **Current quest:** AI & Data Engineering Intern at ARM Hub (Nov 2026-Mar 2027), building local small-model text-to-SQL workflows with retrieval, evaluation, and SQL validation.
+- **Research:** UQ Honours thesis on cryptocurrency crime attribution.
 
-- **Education:** Bachelor of Engineering (Honours), Software Engineering at The University of Queensland; expected July 2027.
-- **AI & Data Engineering Intern, ARM Hub:** building local small-model text-to-SQL workflows for enterprise data, including retrieval, evaluation, and SQL validation (Nov 2026–Mar 2027).
-- **Honours research:** cryptocurrency crime attribution.
+## Pokédex entries
 
-## Selected projects
+### No. 001 - [PitStop Intelligence](https://github.com/anshkataria/pitstop-intelligence)
 
-### [PitStop Intelligence](https://github.com/anshkataria/pitstop-intelligence)
-
-An F1 analytics and prediction platform.
+F1 analytics and prediction platform.
 
 `Java` · `Spring Boot` · `FastAPI` · `Angular` · `PostgreSQL` · `Redis` · `XGBoost` · `MLflow`
 
-### [Veloce](https://github.com/anshkataria/veloce)
+### No. 002 - [Veloce](https://github.com/anshkataria/veloce)
 
-A full-stack commerce platform built around a Spring Boot API.
+Full-stack commerce platform built around a Spring Boot API.
 
 `React` · `Spring Boot` · `PostgreSQL` · `Stripe`
 
-### [Ticket Tailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)
+### No. 003 - [Ticket Tailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)
 
-A serverless event platform built with AWS services and Terraform.
+Serverless event platform built with AWS services and Terraform.
 
 `AWS Lambda` · `API Gateway` · `RDS` · `SQS` · `EventBridge` · `DynamoDB` · `Terraform`
 
-## Focus
+## Moveset
 
 - **Languages:** Java, Python, TypeScript, JavaScript, C, SQL
 - **Frameworks:** Spring Boot, FastAPI, React, Angular
 - **Cloud & delivery:** AWS, Docker, Terraform, automated testing
 - **Applied AI:** local LLMs, retrieval-augmented generation, LangGraph
 
-**Recognition:** Judges' Choice, UQ HackAIthon 2026.
+**Achievement unlocked:** Judges' Choice, UQ HackAIthon 2026.
