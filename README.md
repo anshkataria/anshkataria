@@ -1,32 +1,42 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="dark.svg">
-  <img alt="profile" src="dark.svg">
-</picture>
+# Ansh Kataria
 
-### Currently
+**Software Engineering (Honours) student at UQ · AI & Data Engineering Intern at ARM Hub**
 
-AI & ML Intern @ ChatStat &middot; Honours thesis: *Catching Cyber Criminals &mdash;
-A Multi-tier Approach to Attributing Cryptocurrency Crime* &middot; UQ, Class of 2027
+[Portfolio](https://anshkataria.me) · [LinkedIn](https://linkedin.com/in/anshkataria7) · [Email](mailto:anshkataria710@gmail.com) · [GitHub](https://github.com/anshkataria)
 
-### Selected work
+I build backend platforms and applied AI systems, with a focus on reliable services and practical data workflows. Based in Brisbane, Australia.
 
-**[Pitstop Intelligence](https://github.com/anshkataria/pitstop-intelligence)** &mdash; F1 analytics as five polyglot microservices.
-Live timing over SSE with Redis pub/sub fan-out; XGBoost predictions from a
-dedicated inference service with MLflow tracking. Internal-token trust boundaries
-between services.
-`Java 21` `Spring Boot` `FastAPI` `Angular` `Redis` `XGBoost` `Docker`
+## About
 
-**[Ticket Tailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)** &mdash; Serverless event platform, 6-person Agile team. Seven Lambdas
-behind API Gateway, Cognito auth, RDS behind a PgBouncer pooler to survive Lambda
-connection storms. EventBridge + SQS notification engine.
-`AWS Lambda` `API Gateway` `DynamoDB` `SQS` `EventBridge` `React`
+- **Education:** Bachelor of Engineering (Honours), Software Engineering at The University of Queensland; expected July 2027.
+- **AI & Data Engineering Intern, ARM Hub:** building local small-model text-to-SQL workflows for enterprise data, including retrieval, evaluation, and SQL validation (Nov 2026–Mar 2027).
+- **Honours research:** cryptocurrency crime attribution.
 
-**[Veloce](https://github.com/anshkataria/veloce)** &mdash; Commerce monorepo, two React
-frontends on one Spring Boot API. Server-authoritative pricing, pessimistic locking
-against oversell, signature-verified Stripe webhooks, full test pyramid in CI.
-`React 19` `Spring Boot` `PostgreSQL` `Stripe` `Docker`
+## Selected projects
 
-**Cloud-Native Analysis API** &mdash; Dockerised Flask on AWS, Terraform-provisioned,
-load tested toward 50,000+ concurrent requests. *(repo opens 17 Aug 2026)*
-`Flask` `AWS` `Aurora` `Terraform`
+### [PitStop Intelligence](https://github.com/anshkataria/pitstop-intelligence)
+
+An F1 analytics and prediction platform.
+
+`Java` · `Spring Boot` · `FastAPI` · `Angular` · `PostgreSQL` · `Redis` · `XGBoost` · `MLflow`
+
+### [Veloce](https://github.com/anshkataria/veloce)
+
+A full-stack commerce platform built around a Spring Boot API.
+
+`React` · `Spring Boot` · `PostgreSQL` · `Stripe`
+
+### [Ticket Tailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)
+
+A serverless event platform built with AWS services and Terraform.
+
+`AWS Lambda` · `API Gateway` · `RDS` · `SQS` · `EventBridge` · `DynamoDB` · `Terraform`
+
+## Focus
+
+- **Languages:** Java, Python, TypeScript, JavaScript, C, SQL
+- **Frameworks:** Spring Boot, FastAPI, React, Angular
+- **Cloud & delivery:** AWS, Docker, Terraform, automated testing
+- **Applied AI:** local LLMs, retrieval-augmented generation, LangGraph
+
+**Recognition:** Judges' Choice, UQ HackAIthon 2026.
