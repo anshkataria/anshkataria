@@ -1,32 +1,68 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="dark.svg">
-  <img alt="profile" src="dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light.svg">
+  <img src="light.svg" alt="Custom Pokédex-style profile banner for Ansh Kataria">
 </picture>
 
-### Currently
+<p align="center">
+  <a href="https://anshkataria.me">Portfolio</a> ·
+  <a href="https://linkedin.com/in/anshkataria7">LinkedIn</a> ·
+  <a href="mailto:anshkataria710@gmail.com">Email</a> ·
+  <a href="https://github.com/anshkataria">GitHub</a>
+</p>
 
-AI & ML Intern @ ChatStat &middot; Honours thesis: *Catching Cyber Criminals &mdash;
-A Multi-tier Approach to Attributing Cryptocurrency Crime* &middot; UQ, Class of 2027
+## Trainer data
 
-### Selected work
+Software Engineering (Honours) student at The University of Queensland, expected to graduate in July 2027. I build backend platforms and applied AI systems, and I'm based in Brisbane, Australia.
 
-**[Pitstop Intelligence](https://github.com/anshkataria/pitstop-intelligence)** &mdash; F1 analytics as five polyglot microservices.
-Live timing over SSE with Redis pub/sub fan-out; XGBoost predictions from a
-dedicated inference service with MLflow tracking. Internal-token trust boundaries
-between services.
-`Java 21` `Spring Boot` `FastAPI` `Angular` `Redis` `XGBoost` `Docker`
+- **Current quest:** AI & Data Engineering Intern at ARM Hub (Nov 2026-Mar 2027), building local small-model text-to-SQL workflows with retrieval, evaluation, and SQL validation.
+- **Research:** UQ Honours thesis on cryptocurrency crime attribution.
 
-**[Ticket Tailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)** &mdash; Serverless event platform, 6-person Agile team. Seven Lambdas
-behind API Gateway, Cognito auth, RDS behind a PgBouncer pooler to survive Lambda
-connection storms. EventBridge + SQS notification engine.
-`AWS Lambda` `API Gateway` `DynamoDB` `SQS` `EventBridge` `React`
+## Pokédex entries
 
-**[Veloce](https://github.com/anshkataria/veloce)** &mdash; Commerce monorepo, two React
-frontends on one Spring Boot API. Server-authoritative pricing, pessimistic locking
-against oversell, signature-verified Stripe webhooks, full test pyramid in CI.
-`React 19` `Spring Boot` `PostgreSQL` `Stripe` `Docker`
+<details open>
+<summary><strong>No. 001 - PitStop Intelligence</strong></summary>
 
-**Cloud-Native Analysis API** &mdash; Dockerised Flask on AWS, Terraform-provisioned,
-load tested toward 50,000+ concurrent requests. *(repo opens 17 Aug 2026)*
-`Flask` `AWS` `Aurora` `Terraform`
+F1 analytics and prediction platform.
+
+- **Repository:** [anshkataria/pitstop-intelligence](https://github.com/anshkataria/pitstop-intelligence)
+- **Type:** Data and prediction
+- **Stack:** `Java` · `Spring Boot` · `FastAPI` · `Angular` · `PostgreSQL` · `Redis` · `XGBoost` · `MLflow`
+
+</details>
+
+<details open>
+<summary><strong>No. 002 - Veloce</strong></summary>
+
+Full-stack commerce platform built around a Spring Boot API.
+
+- **Repository:** [anshkataria/veloce](https://github.com/anshkataria/veloce)
+- **Type:** Commerce and backend
+- **Stack:** `React` · `Spring Boot` · `PostgreSQL` · `Stripe`
+
+</details>
+
+<details open>
+<summary><strong>No. 003 - Ticket Tailor</strong></summary>
+
+Serverless event platform built with AWS services and Terraform.
+
+- **Repository:** [CSSE6400/2026-Prac3-TicketTailor](https://github.com/CSSE6400/2026-Prac3-TicketTailor)
+- **Type:** Cloud and serverless
+- **Stack:** `AWS Lambda` · `API Gateway` · `RDS` · `SQS` · `EventBridge` · `DynamoDB` · `Terraform`
+
+</details>
+
+## Moveset
+
+| Category | Skills |
+| --- | --- |
+| Languages | Java · Python · TypeScript · JavaScript · C · SQL |
+| Frameworks | Spring Boot · FastAPI · React · Angular |
+| Cloud and data | AWS · Docker · Terraform · PostgreSQL · Redis |
+| Applied AI | Local LLMs · RAG · LangGraph |
+| Quality | Automated testing · SQL validation |
+
+## Badge earned
+
+**Judges' Choice** at UQ HackAIthon 2026.
